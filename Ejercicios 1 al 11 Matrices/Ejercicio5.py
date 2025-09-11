@@ -14,7 +14,7 @@ def tamanoMatriz():
 def crearMatriz(fila, columna):
     while True:
         try:
-            opcion = int(input("Elija una opcion: \n 1-Llenar la matriz manualmente \n2-Llenar la matriz de manera aleatoria \n"))
+            opcion = int(input("Elija una opcion: \n1-Llenar la matriz manualmente \n2-Llenar la matriz de manera aleatoria \n"))
             if opcion == 1:
                 matriz = np.zeros((fila, columna), dtype=int)
                 for i in range(fila):
@@ -29,7 +29,15 @@ def crearMatriz(fila, columna):
         except:
             print("No se ingreso un numero")
     print(f"Esta es la matriz resultantes: \n {matriz}")
+    #Opcion 1
     print(f"Este es el numero mas grande de la matriz: {matriz.max()}")
+    #Opcion 2
+    mayor = matriz[0][0]
+    for i in range(fila):
+        for j in range(columna):
+            if matriz[i][j] > mayor:
+                mayor = matriz[i][j]
+    print(f"Numero mayor de la matriz {mayor}")
 
 print("Ingrese el tamaño de las filas")
 filas = tamanoMatriz()

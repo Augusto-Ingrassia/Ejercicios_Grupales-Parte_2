@@ -31,10 +31,22 @@ def crearMatriz(fila, columna):
     
     print(f"\nMatriz original:\n{matriz}")
     
-    # 🔹 Calcular la transpuesta
+    # 🔹 Calcular la transpuesta 
+    #Opcion 1
     transpuesta = matriz.T
-    
     print(f"\nMatriz transpuesta:\n{transpuesta}")
+
+    #Opcion 2
+    traspuesta2 = []
+    for j in range(columna):
+        nuevaFila = []
+        for i in range(fila):
+            nuevaFila.append(int(matriz[i][j]))
+        traspuesta2.append(nuevaFila)
+    print("Traspuesta: ")
+    for i in traspuesta2:
+        print(i)
+
 
 print("Ingrese el tamaño de las filas")
 filas = tamanoMatriz()

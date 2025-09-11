@@ -14,7 +14,7 @@ def tamanoMatriz():
 def crearMatriz(tam):
     while True:
         try:
-            opcion = int(input("Elija una opcion: \n 1-Llenar la matriz manualmente \n2-Llenar la matriz de manera aleatoria \n"))
+            opcion = int(input("Elija una opcion: \n1-Llenar la matriz manualmente \n2-Llenar la matriz de manera aleatoria \n"))
             if opcion == 1:
                 matriz = np.zeros((tam, tam), dtype=int)
                 for i in range(tam):
@@ -29,7 +29,15 @@ def crearMatriz(tam):
         except:
             print("No se ingreso un numero")
     print(f"Esta es la matriz resultantes: \n {matriz}")
+    #Opcion 1
     print(f"Estos son los valores de la diagonal {np.diag(matriz)}")
+    #Opcion 2
+    diagonal = []
+    for i in range(tam):
+        for j in range(tam):
+            if i == j:
+                diagonal.append(int(matriz[i][j]))
+    print(f"Diagonal central {diagonal}")
 
 print("Ingrese el tamaño de la matriz")
 tamano = tamanoMatriz()

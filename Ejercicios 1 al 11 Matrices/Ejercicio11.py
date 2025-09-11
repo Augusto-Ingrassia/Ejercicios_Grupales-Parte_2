@@ -33,8 +33,17 @@ def crearMatriz(fila, columna):
 
     # 🔹 Rotar 90° sentido horario = transpuesta + invertir filas
     rotada = np.transpose(matriz)[::-1]
-
     print(f"\nMatriz rotada 90° en sentido horario:\n{rotada}")
+    #Opcion 2
+    matrizRotada = []
+    for j in range(columna):
+        nuevaFila = []
+        for i in range(fila-1,-1,-1):
+            nuevaFila.append(int(matriz[i][j]))
+        matrizRotada.append(nuevaFila)
+    print("Matriz rotada 90°")
+    for i in matrizRotada:
+        print(i)
 
 print("Ingrese el tamaño de las filas")
 filas = tamanoMatriz()

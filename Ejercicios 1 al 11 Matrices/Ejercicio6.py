@@ -39,6 +39,15 @@ def crearMatriz(fila, columna):
     
     print(f"\nMatriz resultante al multiplicar por {escalar}:\n{resultado}")
 
+    #Opcion 2:
+    resultado2 = matriz
+    for i in range(fila):
+        for j in range(columna):
+            resultado2[i][j] *= escalar
+    print("Resultado")
+    for i in resultado2:
+        print(i)
+        
 print("Ingrese el tamaño de las filas")
 filas = tamanoMatriz()
 print("Ingrese el tamaño de las columnas")
