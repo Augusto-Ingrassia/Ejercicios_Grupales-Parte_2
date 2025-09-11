@@ -9,7 +9,7 @@ while True:
         numero = float(dato)
         lista.append(numero)
     except ValueError:
-        print("No ah ingresado un numero, vuelva a intentar")
+        print("No ha ingresado un numero, vuelva a intentar")
 print(f"Esta es la lista completa: {lista}")
 while True:
     try:
