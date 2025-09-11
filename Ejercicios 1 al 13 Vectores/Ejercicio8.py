@@ -11,6 +11,7 @@ for i in range(len(numeros)):
         if numeros[j] == numeros[i]:
             if numeros[j] not in numerosRepetidos:
                 numerosRepetidos.append(numeros[j])
+print(f"Lista de numeros repetidos: {numerosRepetidos}")
 
 #Con libreria
 conteo = Counter(numeros)
